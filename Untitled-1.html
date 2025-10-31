@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untitled-1</title>
+<style>
+* {margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}
+body {background:#1a1a1a; color:white;}
+nav {background: rgba(0,0,0,0.7); padding:15px 30px; text-align:center; position:sticky; top:0; z-index:100;}
+nav ul {list-style:none; display:flex; justify-content:center; gap:30px;}
+nav ul li a {color:#ff6b00; text-decoration:none; font-weight:bold; padding:10px 20px; border-radius:10px; transition:all 0.3s ease;}
+nav ul li a:hover, nav ul li a.active {background: linear-gradient(45deg,#ff0000,#ff9900); color:white; box-shadow:0 0 15px #ff4500,0 0 30px #ff6347;}
+header {height: 70vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; background: linear-gradient(120deg, #ff4b2b, #ff416c); animation: fireBG 15s linear infinite;}
+@keyframes fireBG {0%{filter:hue-rotate(0deg);}50%{filter:hue-rotate(15deg);}100%{filter:hue-rotate(0deg);}}
+header h1 {font-size:3em; margin-bottom:20px; animation:textGlow 2s infinite alternate;}
+header p {font-size:1.5em; margin-bottom:30px; max-width:800px; animation:textGlow 2s infinite alternate-reverse;}
+@keyframes textGlow {0%{text-shadow:0 0 5px #ff4500,0 0 10px #ff6347;}100%{text-shadow:0 0 20px #ff0000,0 0 40px #ff8c00;}}
+.main-buttons {margin-top:20px; display:flex; gap:20px; flex-wrap:wrap; justify-content:center;}
+.btn {padding:15px 40px; background: linear-gradient(45deg,#ff4500,#ff8c00,#ff0000); color:white; text-decoration:none; font-weight:bold; border-radius:50px; box-shadow:0 0 10px #ff4500,0 0 20px #ff8c00; transition:all 0.3s ease;}
+.btn:hover {transform:scale(1.1); box-shadow:0 0 20px #ff0000,0 0 40px #ff8c00,0 0 60px #ff4500;}
+.question-section {background: #111; padding:30px 20px; text-align:center; margin-bottom:20px; border-radius:20px;}
+.question-section h2 {font-size:2em; margin-bottom:20px; color:#ff6b00;}
+.question-section input {padding:10px 15px; width:60%; max-width:300px; border-radius:10px; border:none; margin-bottom:20px;}
+.question-section button {padding:10px 25px; border:none; border-radius:10px; background:#ff4500; color:white; font-weight:bold; cursor:pointer; transition:0.3s;}
+.question-section button:hover {background:#ff6347; box-shadow:0 0 15px #ff4500,0 0 25px #ff8c00;}
+</style>
+</head>
+<body>
+<nav>
+    <ul>
+        <li><a href="Untitled-1.html" class="active">الرئيسية</a></li>
+        <li><a href="Untitled-2.html">لغات البرمجة</a></li>
+        <li><a href="Untitled-3.html">المبرمجون</a></li>
+    </ul>
+</nav>
+
+<section class="question-section">
+    <h2>ما هي أكثر لغة برمجة تتقنها؟</h2>
+    <input type="text" placeholder="اكتب لغتك المفضلة">
+    <br>
+    <button>إرسال</button>
+</section>
+
+<header>
+    <h1>🔥 مرحباً بك في عالم البرمجة 🔥</h1>
+    <p>البرمجة هي المهارة التي تفتح لك أبواب المستقبل، حيث يمكنك تطوير تطبيقات الويب، الألعاب، برامج سطح المكتب، وحتى الذكاء الاصطناعي. تعلم البرمجة خطوة بخطوة وابدأ رحلتك الآن</p>
+    <div class="main-buttons">
+        <a href="Untitled-2.html" class="btn">لغات البرمجة</a>
+        <a href="Untitled-3.html" class="btn">المبرمجون</a>
+    </div>
+</header>
+</body>
+</html>
